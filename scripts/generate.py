@@ -90,16 +90,20 @@ def build_experience(variant_name, experience, experience_sets):
     ]
 
 
-def build_skills(variant_name, skills, order):
+def build_skills(variant_name, skills, order, details):
     by_label = {group["label"]: group for group in skills}
-    unknown = [label for label in order if label not in by_label]
+    unknown = [label for label in [*order, *details] if label not in by_label]
     if unknown:
         fail(
-            f"variant '{variant_name}' orders unknown skills groups: "
+            f"variant '{variant_name}' names unknown skills groups: "
             f"{', '.join(unknown)}. Known groups: {', '.join(by_label)}"
         )
-    # Groups the variant leaves out are not shown.
-    return [by_label[label] for label in order]
+    # Groups the variant leaves out are not shown; skills_details replaces a
+    # group's text for this variant only.
+    return [
+        {**by_label[label], "details": details.get(label, by_label[label]["details"])}
+        for label in order
+    ]
 
 
 def build_variant(variant_name, variant, shared):
@@ -131,7 +135,12 @@ def build_variant(variant_name, variant, shared):
             sections[key] = build_experience(variant_name, value, experience_sets)
             sections["projects"] = projects
         elif key == "skills":
-            sections[key] = build_skills(variant_name, value, variant["skills_order"])
+            sections[key] = build_skills(
+                variant_name,
+                value,
+                variant["skills_order"],
+                variant.get("skills_details") or {},
+            )
         else:
             sections[key] = [
                 pick_highlights(entry, None) if isinstance(entry, dict) else entry
