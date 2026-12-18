@@ -90,6 +90,21 @@ def build_experience(variant_name, experience, experience_sets):
     ]
 
 
+def build_open_source(variant_name, entries, selected):
+    """All entries by default, or only the ids the variant lists, in order."""
+    if selected is not None:
+        by_id = {entry.get("id"): entry for entry in entries}
+        unknown = [entry_id for entry_id in selected if entry_id not in by_id]
+        if unknown:
+            fail(
+                f"variant '{variant_name}' lists unknown open source ids: "
+                f"{', '.join(unknown)}. Known ids: "
+                f"{', '.join(i for i in by_id if i)}"
+            )
+        entries = [by_id[entry_id] for entry_id in selected]
+    return [pick_highlights(entry, None) for entry in entries]
+
+
 def build_skills(variant_name, skills, order, details):
     by_label = {group["label"]: group for group in skills}
     unknown = [label for label in [*order, *details] if label not in by_label]
@@ -106,7 +121,7 @@ def build_skills(variant_name, skills, order, details):
     ]
 
 
-def build_variant(variant_name, variant, shared):
+def build_variant(variant_name, variant, shared, open_source):
     missing = [key for key in REQUIRED_VARIANT_KEYS if key not in variant]
     if missing:
         fail(f"variant '{variant_name}' is missing: {', '.join(missing)}")
@@ -128,12 +143,18 @@ def build_variant(variant_name, variant, shared):
     cv.setdefault("headline", variant.get("headline"))
 
     projects = build_projects(variant_name, variant, project_sets)
+    contributions = build_open_source(
+        variant_name, open_source, variant.get("open_source")
+    )
 
     sections = {"summary": variant["summary"]}
     for key, value in base_sections.items():
         if key == "experience":
             sections[key] = build_experience(variant_name, value, experience_sets)
             sections["projects"] = projects
+            # RenderCV would print an empty heading, so skip an empty section.
+            if contributions:
+                sections["open_source_contributions"] = contributions
         elif key == "skills":
             sections[key] = build_skills(
                 variant_name,
@@ -162,13 +183,15 @@ for filename in SHARED_FILES:
         fail(f"{path.relative_to(ROOT)} does not exist")
     shared.update(load_yaml(path))
 
+open_source = load_yaml(SRC / "open-source.yaml").get("open_source") or []
+
 variant_paths = sorted(VARIANTS_DIR.glob("*.yaml"))
 if not variant_paths:
     fail(f"no variants found in {VARIANTS_DIR.relative_to(ROOT)}")
 
 # Build everything first so a broken variant leaves no partial output.
 documents = {
-    path.stem: build_variant(path.stem, load_yaml(path), shared)
+    path.stem: build_variant(path.stem, load_yaml(path), shared, open_source)
     for path in variant_paths
 }
 

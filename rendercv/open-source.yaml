@@ -1,0 +1,27 @@
+# Open source contributions, shown after Projects in every variant.
+# The section is left out of the CV while this list is empty.
+#
+# One entry per project, one highlight per pull request, merged ones first.
+# Keep each highlight to one line, ending with the link and its status
+# (merged, under review, in progress). `id` is only used by variants that
+# pick their own entries with an `open_source` list.
+
+open_source:
+  - id: devlake
+    name: "[Apache DevLake](https://github.com/apache/devlake) (Go)"
+    date: 2026-12
+    highlights:
+      - "Fixed GitHub App token creation failing on clock drift in a developer
+        tool ([#9487](https://github.com/apache/devlake/pull/9487), merged)"
+      # TODO: replace with the pull request link once it is open.
+      - "Adding GitHub pull request assignee collection, from an issue I raised
+        ([#9492](https://github.com/apache/devlake/issues/9492), in progress)"
+  - id: opennsw
+    name: "[OpenNSW Sri Lanka](https://github.com/OpenNSW/nsw-srilanka) (React,
+      TypeScript)"
+    date: 2026-11
+    highlights:
+      - "Built a shared hook for the trader app's confirmation dialogs
+        ([#1209](https://github.com/OpenNSW/nsw-srilanka/pull/1209), merged)"
+      - "Moved an admin screen to shared data-fetching hooks, with tests
+        ([#1145](https://github.com/OpenNSW/nsw-srilanka/pull/1145), merged)"

@@ -66,6 +66,7 @@ rendercv/
   locale.yaml, settings.yaml, design.yaml   shared RenderCV settings
   base.yaml        name, contacts, education, experience, activities, skills
   projects/        one file per project
+  open-source.yaml open source contributions, shown in every role
   variants/        one file per role: se, backend, devops, mobile
 ```
 
@@ -87,6 +88,8 @@ highlight_sets:                # optional
     project1: devops          # use highlights_devops from projects/<project_name>.yaml
   experience:
     company1: devops          # use highlights_devops from the entry with id: company1
+open_source:                   # optional, ids from open-source.yaml, in order
+  - project1                   # leave out to show all, or set [] to show none
 skills_details:                # optional
   Languages: Python, Bash, Go  # replaces that group's text for this variant only
 ```
@@ -99,6 +102,10 @@ If an entry has no list for the requested set, its normal `highlights` are used.
 1. Create `rendercv/projects/<name>.yaml` with the usual RenderCV entry fields (`name`, `start_date`, `end_date`, `summary`, `highlights`, ...).
 2. Optionally add alternative lists such as `highlights_mobile`.
 3. Add `<name>` to the `projects` list of each variant that should show it.
+
+## Adding an Open Source Contribution
+
+Add a highlight under the project's entry in `rendercv/open-source.yaml`, or a new entry with an `id`, `name`, `date` and `highlights`. Link the pull request and state whether it is merged or under review. The section is hidden while the list is empty.
 
 ## Adding a Role
 
