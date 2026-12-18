@@ -1,10 +1,38 @@
-# Not used by any variant at the moment.
-name: PediaLink  # TODO: link, if public
+# `highlights` is the full list; SE and Backend use the short sets below.
+name: "[PediaLink](https://github.com/Pedialink-Project/pedialink)"
 date:
 start_date: 2025-07
 end_date: 2026-04
 location:
-summary: Child and maternal health system built by a 4-person university team.
+summary: Child and maternal health system for Sri Lankan MOH offices, built by a
+  4-person university team in PHP and PostgreSQL on the team's own MVC framework.
 highlights:
-  - Built in PHP on a custom framework, with PostgreSQL and Docker.
-  # TODO: which parts you built yourself
+  - Built the child and maternal health record features for doctors and
+    midwives, covering child profiles, antenatal care, and visit records,
+    with validation and a way to mark records as invalid.
+  - Wrote the health calculations that use age, height, weight, head
+    circumference, and BMI to flag each child as good, at risk, or critical.
+  - Built the parent portal's dashboard, growth tracking, vaccination,
+    appointment, and calendar pages.
+  - Built event management for admins and event booking for parents,
+    including participant limits, cancellations, and visibility controls.
+  - Built the in-app notification service and connected it to the background
+    appointment worker to alert users about missed appointments.
+  - Extended the team's framework with new query builder methods (whereIn,
+    whereNotIn, pluck, limit and offset) and data sharing across views in the
+    template engine.
+# Full-stack: user-facing features first.
+highlights_se:
+  - Built the parent portal, covering growth tracking, vaccinations, and
+    appointments.
+  - Built child and maternal health records, with automatic at-risk and
+    critical status checks.
+  - Built event booking and the in-app notification service.
+# Backend: services, data, and framework work first.
+highlights_backend:
+  - Built the health record services, with automatic at-risk and critical
+    status checks.
+  - Built the notification service and connected it to the background
+    appointment worker.
+  - Extended the team's query builder with whereIn, whereNotIn, pluck, limit,
+    and offset.
