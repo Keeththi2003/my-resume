@@ -34,7 +34,8 @@ cv:
           - "GPA: 3.08/4.00"
           - "Relevant Coursework: Data Structures & Algorithms, Software
             Architecture, Operating Systems, Computer Networks, Machine
-            Learning, Cryptography, and Cyber Security"
+            Learning, Cryptography, Cyber Security, and System and Network
+            Administration"
     experience:
       - id: alphintra
         company: Alphintra
@@ -123,9 +124,10 @@ cv:
         details: PostgreSQL, MongoDB, Redis
 
       - label: Cloud & DevOps
-        details: Google Cloud Platform (Cloud Run, GKE, Cloud SQL), AWS (EC2, S3),
-          Docker, Terraform
+        details: Google Cloud Platform (Cloud Run, GKE, Cloud SQL, Cloud Build),
+          AWS (EC2, S3), Docker, Docker Compose, Kubernetes, Terraform, GitHub
+          Actions, CI/CD, Prometheus, Grafana, Linux
 
       - label: Architecture & APIs
         details: Microservices, gRPC, REST APIs, Protocol Buffers (Protobuf),
-          Event-Driven Design
+          Apache Kafka, Event-Driven Design
