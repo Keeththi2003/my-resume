@@ -1,42 +1,38 @@
 name: "[Cipherlux](https://app.cipherlux.com)"
 date:
 start_date: 2025-10
-end_date: present
+end_date: 2026-05
 location:
-summary: AI-powered algorithmic trading platform built with a cloud-native
-  microservices architecture on GCP.
+summary: AI-powered algorithmic trading platform for an Alphintra client, built
+  as 11+ cloud-native microservices on GCP.
 highlights:
-  - Architected a cloud-native microservices system using Node.js
-    (Fastify), Python, and Next.js, supporting both web and mobile
-    (React Native Expo) platforms.
-  - Engineered a low-latency, event-driven backend utilizing Redis
-    (Pub/Sub, Streams) and gRPC with Protocol Buffers for highly
-    efficient inter-service communication.
-  - Developed AI-based inference services in Python to analyze real-time
-    trading signals and execute automated high-frequency trades.
-  - Built high-speed market data pipelines using WebSockets to process
-    and visualize live exchange data with minimal delay.
-  - Deployed and managed scalable infrastructure on GCP using Cloud Run,
-    GKE, and Cloud SQL, securing workflows with JWT and API key
-    management.
-  - Automated the entire deployment lifecycle by implementing CI/CD
-    pipelines using Terraform (IaC) and Cloud Build for multi-stage
-    production environments.
-# Same bullets, infrastructure and delivery first.
+  - Developed 5 cloud-native microservices in Node.js (Fastify) and Python,
+    serving a Next.js web app and a React Native (Expo) mobile app.
+  - Built an event-driven backend with Redis Pub/Sub and Streams, and used
+    gRPC with Protocol Buffers for communication between services.
+  - Built market data pipelines that stream live exchange data over
+    WebSockets, so trading signals and charts update in real time.
+  - Developed AI inference services in Python that analyze market signals
+    and place automated trades based on the trading strategies.
+  - Built CI/CD pipelines with Cloud Build and provisioned infrastructure
+    with Terraform (IaC) for separate dev and prod environments.
+  - Deployed services to GKE, Cloud Run, and Cloud SQL on GCP, securing
+    service and user access with JWT authentication and API key management.
+  - Containerized the services with Docker for multi-container local
+    development, and set up service monitoring in the platform's admin service.
+# Infrastructure and delivery first.
 highlights_devops:
-  - Automated the entire deployment lifecycle by implementing CI/CD
-    pipelines using Terraform (IaC) and Cloud Build for multi-stage
-    production environments.
-  - Deployed and managed scalable infrastructure on GCP using Cloud Run,
-    GKE, and Cloud SQL, securing workflows with JWT and API key
-    management.
-  - Architected a cloud-native microservices system using Node.js
-    (Fastify), Python, and Next.js, supporting both web and mobile
-    (React Native Expo) platforms.
-  - Engineered a low-latency, event-driven backend utilizing Redis
-    (Pub/Sub, Streams) and gRPC with Protocol Buffers for highly
-    efficient inter-service communication.
-  - Built high-speed market data pipelines using WebSockets to process
-    and visualize live exchange data with minimal delay.
-  - Developed AI-based inference services in Python to analyze real-time
-    trading signals and execute automated high-frequency trades.
+  - Built CI/CD pipelines with Cloud Build and provisioned infrastructure
+    with Terraform (IaC) for separate dev and prod environments.
+  - Deployed services to GKE, Cloud Run, and Cloud SQL on GCP, securing
+    service and user access with JWT authentication and API key management.
+  - Containerized 5 microservices with Docker for multi-container local
+    development, keeping builds consistent from a developer's machine to GCP.
+  - Set up service monitoring in the platform's admin service to track the
+    health of the running services.
+  - Built an event-driven backend with Redis Pub/Sub and Streams, and used
+    gRPC with Protocol Buffers for communication between services.
+  - Developed the services in Node.js (Fastify) and Python, serving a Next.js
+    web app and a React Native (Expo) mobile app.
+  - Built market data pipelines that stream live exchange data over
+    WebSockets, so trading signals and charts update in real time.

@@ -9,7 +9,7 @@
 
 cv:
   name: Keeththigan Kajenthirakumar
-  location: Jaffna, Sri Lanka
+  location: Colombo, Sri Lanka
   email: keeththi2003@gmail.com
   photo:
   phone: +94 775207169
@@ -28,13 +28,14 @@ cv:
         date:
         start_date: 2024-05
         end_date: 2028-05
-        location: Sri Lanka
+        location: Colombo, Sri Lanka
         summary:
         highlights:
           - "GPA: 3.08/4.00"
           - "Relevant Coursework: Data Structures & Algorithms, Software
             Architecture, Operating Systems, Computer Networks, Machine
-            Learning, Cryptography, and Cyber Security"
+            Learning, Cryptography, Cyber Security, and System and Network
+            Administration"
     experience:
       - id: alphintra
         company: Alphintra
@@ -42,65 +43,64 @@ cv:
         date:
         start_date: 2025-10
         end_date: present
-        location: Colombo, LK
-        summary:
+        location: Colombo, Sri Lanka
+        summary: Building AI automation on Google Workspace, after working on the
+          Cipherlux client platform.
         highlights:
-          - Architected and maintained high-performance backend services using
-            Node.js and Python to support real-time data processing for an
-            AI-driven trading platform
-          - Implemented a scalable microservices architecture utilizing
-            event-driven communication patterns to ensure seamless inter-service
-            integration.
-          - Managed cloud infrastructure on Google Cloud Platform (GCP),
-            focusing on deployment automation, system monitoring, and
-            performance optimization.
-          - Partnered with cross-functional engineering teams to conduct
-            rigorous testing and enhance system reliability for production
-            environments.
-        # Same bullets, infrastructure first.
+          - Worked on 5 of the 11+ microservices of Cipherlux, an AI trading
+            platform built for a client, on GCP with Node.js, Python, Redis, and
+            gRPC.
+          - Built a Google Chat project-management app with Google Apps Script,
+            where AI-generated tasks are reviewed through approve, edit, and
+            reject cards, with automated standups and project health reports.
+          - Set up CI for the app, with GitHub Actions (lint, test, build) for
+            its React and TypeScript web client and 400+ Jest tests that must
+            pass before every Apps Script deploy.
         highlights_devops:
-          - Managed cloud infrastructure on Google Cloud Platform (GCP),
-            focusing on deployment automation, system monitoring, and
-            performance optimization.
-          - Implemented a scalable microservices architecture utilizing
-            event-driven communication patterns to ensure seamless inter-service
-            integration.
-          - Architected and maintained high-performance backend services using
-            Node.js and Python to support real-time data processing for an
-            AI-driven trading platform
-          - Partnered with cross-functional engineering teams to conduct
-            rigorous testing and enhance system reliability for production
-            environments.
+          - Worked on 5 of the 11+ microservices of Cipherlux, an AI trading
+            platform built for a client, including its Cloud Build and Terraform
+            CI/CD and GKE deployments.
+          - Set up CI for an internal Google Chat app, with GitHub Actions (lint,
+            test, build) for its React and TypeScript web client and 400+ Jest
+            tests that must pass before every Apps Script deploy.
+          - Built the app's AI automation with Google Apps Script, where
+            AI-generated tasks are reviewed through approve, edit, and reject
+            cards, with automated standups and project health reports.
       - id: asta-intern
         company: Asta
         position: Software Engineer Intern
         date:
         start_date: 2025-05
         end_date: 2025-10
-        location: Colombo, LK
+        location: Colombo, Sri Lanka
         summary:
         highlights:
-          - Engineered responsive, SEO-optimized landing pages and web
-            interfaces using React and Next.js
-          - Developed and integrated robust Node.js APIs to bridge frontend
-            requirements with backend data services.
-          - Delivered end-to-end features by collaborating within an agile team
-            to align UI components with functional backend logic.
+          - Built responsive, SEO-optimized landing pages and web interfaces with
+            React and Next.js.
+          - Developed Node.js APIs and connected them to the frontend, so pages
+            were served by backend data services.
+          - Delivered features end to end in an Agile team, from the UI
+            components to the backend logic behind them.
       - id: asta-designer
         company: Asta
         position: Associate UI/UX Designer
         date:
         start_date: 2024-10
         end_date: 2025-03
-        location: Colombo, LK
+        location: Colombo, Sri Lanka
         summary:
         highlights:
           - Designed high-fidelity user interfaces and interactive prototypes
             using Figma, focusing on modern design principles and user-centric
-            flows
+            flows.
           - Optimized digital experiences by conducting usability audits and
             iterating on designs based on stakeholder feedback and user testing.
-    certifications_&_activities:
+        highlights_devops:
+          - Designed high-fidelity user interfaces and interactive prototypes in
+            Figma, focusing on clear user flows and a consistent visual style.
+          - Ran usability audits and user testing, and iterated on designs with
+            stakeholder feedback to improve the user experience.
+    achievements_&_activities:
       - bullet: Finalist | CodeRally 6.0 Hackathon (IEEE Student Branch, IIT)
       - bullet: Participant | UNESCO Youth Hackathon 2025
       - bullet: Participant | CodeArt Competition 2025 by Q4US
@@ -111,21 +111,22 @@ cv:
     # ones you want listed (this changes every variant, including SE).
     skills:
       - label: Languages
-        details: JavaScript (ES6+), TypeScript, Python, C++, Go, PHP, C
+        details: JavaScript (ES6+), TypeScript, Python, C++, Go, Bash, PHP, C
 
       - label: Frontend & Mobile
         details: React.js, Next.js, Tailwind CSS, React Native, Flutter
 
       - label: Backend & Runtime
-        details: Node.js, Express.js, Fastify, FastApi
+        details: Node.js, Express.js, Fastify, FastAPI
 
       - label: Databases & Caching
         details: PostgreSQL, MongoDB, Redis
 
       - label: Cloud & DevOps
-        details: Google Cloud Platform (Cloud Run, GKE, Cloud SQL), AWS (EC2, S3),
-          Docker, Terraform
+        details: Google Cloud Platform (Cloud Run, GKE, Cloud SQL, Cloud Build),
+          AWS (EC2, S3), Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub
+          Actions, CI/CD, Prometheus, Grafana, Linux
 
       - label: Architecture & APIs
         details: Microservices, gRPC, REST APIs, Protocol Buffers (Protobuf),
-          Event-Driven Design
+          Apache Kafka, Event-Driven Design

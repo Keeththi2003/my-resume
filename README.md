@@ -87,6 +87,8 @@ highlight_sets:                # optional
     project1: devops          # use highlights_devops from projects/<project_name>.yaml
   experience:
     company1: devops          # use highlights_devops from the entry with id: company1
+skills_details:                # optional
+  Languages: Python, Bash, Go  # replaces that group's text for this variant only
 ```
 
 If an entry has no list for the requested set, its normal `highlights` are used.

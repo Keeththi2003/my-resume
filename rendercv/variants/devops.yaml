@@ -1,11 +1,11 @@
 output_name: DevOps
-headline:  # TODO: DevOps headline
-summary:  # TODO: tailor for DevOps roles (currently the SE summary)
-  - Computer Science undergraduate with hands-on experience across multiple software engineering internships, specializing in scalable web and backend systems using React, Next.js, Node.js, and Python. Skilled in designing microservices architectures, REST APIs, and real-time systems with Redis, gRPC, and Docker, with production deployment experience on Google Cloud Platform. Familiar with DevOps practices and Linux-based deployment environments, including CI/CD pipelines and infrastructure as code (Terraform). Built and shipped multiple AI-powered platforms end-to-end, with a strong focus on system design and backend engineering.
+headline: Computer Science Undergraduate | DevOps & Cloud Engineering
+summary:
+  - Computer Science undergraduate seeking a DevOps internship, with hands-on experience in CI/CD pipelines, containerized microservices, and cloud infrastructure on GCP and AWS. Built Cloud Build and Terraform pipelines that deploy to Google Cloud Platform (GKE, Cloud Run, Cloud SQL) across dev and prod environments, and deployed Docker containers to Linux-based AWS EC2 instances with S3 storage. Built GitHub Actions pipelines with automated unit, integration, and end-to-end tests, and instrumented services with Prometheus metrics, health checks, and Kafka event pipelines with retries and dead-letter queues. Currently building AI-driven workflow automation on Google Workspace with Google Apps Script.
 projects:
-  - cipherlux
   - gridx
-  - temple-portal
+  - cipherlux
+  - newsgraf
 skills_order:
   - Cloud & DevOps
   - Architecture & APIs
@@ -16,5 +16,12 @@ skills_order:
 highlight_sets:
   projects:
     cipherlux: devops
+    gridx: devops
+    newsgraf: devops
   experience:
     alphintra: devops
+    asta-designer: devops
+# DevOps-only skills text: drops PHP, C and Flutter.
+skills_details:
+  Languages: Python, Bash, TypeScript, JavaScript (ES6+), Go, C++
+  Frontend & Mobile: React.js, Next.js, React Native
