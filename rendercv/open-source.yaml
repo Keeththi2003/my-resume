@@ -21,11 +21,12 @@ open_source:
         ([#9585](https://github.com/apache/devlake/pull/9585), under review)"
   # TODO: add the repository link to the name and the pull request link.
   - id: openriti
-    name: "OpenRiti (TypeScript, Backstage)"
+    name: "[OpenRiti](https://github.com/openriti-platform/backstage-plugins) (TypeScript, Backstage)"
     highlights:
-      - "Made a hardcoded catalog namespace configurable across 7 frontend and
-        backend plugins while keeping backward compatibility (#1000, under
-        review)"
+  - Made a hardcoded catalog namespace configurable across 7 frontend and
+    backend plugins while keeping backward compatibility
+    ([#1000](https://github.com/openriti-platform/backstage-plugins/pull/1000),
+    under review)
   - id: opennsw
     name: "[OpenNSW, Sri Lanka National Single Window](https://github.com/OpenNSW/nsw-srilanka)
       (React, TypeScript)"

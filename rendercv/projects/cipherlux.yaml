@@ -15,9 +15,8 @@ highlights:
     candle data from Kaggle into partitioned BigQuery tables.
   - Built the admin service for reviewing user strategies and inspecting live
     Redis data, reading keys in small batches to avoid slowing down production.
-  - Led development of the React Native mobile app as its main contributor,
-    released the iOS version through TestFlight and the App Store, and built
-    most of the Next.js web pages.
+  - Built most of the Next.js web pages and much of the React Native app, and
+    handled its iOS release through TestFlight and the App Store.
 highlights_backend:
   - Built the notification service end to end, consuming Redis queues and
     delivering alerts by in-app, push (FCM), email, Telegram, and Discord, with
