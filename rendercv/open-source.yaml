@@ -9,19 +9,28 @@
 open_source:
   - id: devlake
     name: "[Apache DevLake](https://github.com/apache/devlake) (Go)"
-    date: 2026-12
     highlights:
-      - "Fixed GitHub App token creation failing on clock drift in a developer
-        tool ([#9487](https://github.com/apache/devlake/pull/9487), merged)"
-      # TODO: replace with the pull request link once it is open.
-      - "Adding GitHub pull request assignee collection, from an issue I raised
-        ([#9492](https://github.com/apache/devlake/issues/9492), in progress)"
+      - "Added GitHub pull request assignee collection across REST and GraphQL,
+        with a database migration and end-to-end tests
+        ([#9541](https://github.com/apache/devlake/pull/9541), merged)"
+      - "Diagnosed and fixed a clock-drift bug that broke GitHub App token
+        creation in a developer tool, adding a regression test
+        ([#9487](https://github.com/apache/devlake/pull/9487), merged)"
+      - "Fixing stale assignee data left after partial runs and full syncs,
+        following maintainer review
+        ([#9585](https://github.com/apache/devlake/pull/9585), under review)"
+  # TODO: add the repository link to the name and the pull request link.
+  - id: openriti
+    name: "OpenRiti (TypeScript, Backstage)"
+    highlights:
+      - "Made a hardcoded catalog namespace configurable across 7 frontend and
+        backend plugins while keeping backward compatibility (#1000, under
+        review)"
   - id: opennsw
-    name: "[OpenNSW Sri Lanka](https://github.com/OpenNSW/nsw-srilanka) (React,
-      TypeScript)"
-    date: 2026-11
+    name: "[OpenNSW, Sri Lanka National Single Window](https://github.com/OpenNSW/nsw-srilanka)
+      (React, TypeScript)"
     highlights:
-      - "Built a shared hook for the trader app's confirmation dialogs
-        ([#1209](https://github.com/OpenNSW/nsw-srilanka/pull/1209), merged)"
-      - "Moved an admin screen to shared data-fetching hooks, with tests
+      - "Built a shared React hook for confirmation dialogs
+        ([#1209](https://github.com/OpenNSW/nsw-srilanka/pull/1209), merged)
+        and moved an admin screen to React Query
         ([#1145](https://github.com/OpenNSW/nsw-srilanka/pull/1145), merged)"
