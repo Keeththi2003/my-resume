@@ -4,8 +4,10 @@
 # skills groups are listed here once; each variant sets their order by label.
 #
 # Experience entries carry an `id` so a variant can pick an alternative
-# highlight set for them (e.g. `highlights_devops`). `id` and `highlights_*`
-# keys are stripped by scripts/generate.py before RenderCV sees them.
+# highlight set for them (e.g. `highlights_devops`). `highlights` is the
+# general set, used by SE, so there is no `highlights_se`. `id` and
+# `highlights_*` keys are stripped by scripts/generate.py before RenderCV
+# sees them.
 
 cv:
   name: Keeththigan Kajenthirakumar
