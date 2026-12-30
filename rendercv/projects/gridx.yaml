@@ -19,7 +19,7 @@ highlights:
   - Delivered identity document uploads across four codebases (auth service,
     API gateway, web, and React Native app), using presigned S3 URLs so files
     go straight to storage.
-  - Wrote Terraform modules to provision the platform on GCP, including
+  - Wrote Terraform modules to provision the platform on AWS, including
     networking, databases, and service hosting, with remote state and separate
     environments.
   - Wrote 440+ automated tests in C++ and TypeScript, including integration
@@ -53,7 +53,7 @@ highlights_mobile:
   - Built API gateway features used by the app, including JWT authentication,
     WebSocket subscriptions, and Google OAuth.
 highlights_devops:
-  - Wrote Terraform modules to provision the platform on GCP, including
+  - Wrote Terraform modules to provision the platform on AWS, including
     networking, databases, and service hosting, with remote state and separate
     environments.
   - Set up the matching engine's CI on GitHub Actions with CMake presets,
