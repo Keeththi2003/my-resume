@@ -1,7 +1,7 @@
 output_name: DevOps
 headline: Computer Science Undergraduate | DevOps & Cloud Engineering
 summary:
-  - Computer Science undergraduate seeking a DevOps internship, with hands-on experience in CI/CD pipelines, containerized microservices, and cloud infrastructure on GCP and AWS. Built Cloud Build and Terraform pipelines that deploy to Google Cloud Platform (GKE, Cloud Run, Cloud SQL) across dev and prod environments, and deployed Docker containers to Linux-based AWS EC2 instances with S3 storage. Built GitHub Actions pipelines with automated unit, integration, and end-to-end tests, and instrumented services with Prometheus metrics, health checks, and Kafka event pipelines with retries and dead-letter queues. Currently building AI-driven workflow automation on Google Workspace with Google Apps Script.
+  - Computer Science undergraduate seeking a DevOps internship, with hands-on experience in CI/CD, containers and cloud infrastructure on GCP and AWS. Wrote Terraform modules for AWS, built GitHub Actions pipelines with unit, integration and end-to-end tests, and deployed services to Google Cloud Run and AWS EC2. Added Prometheus metrics and health checks for Grafana monitoring, and containerised services with Docker.
 projects:
   - gridx
   - cipherlux
