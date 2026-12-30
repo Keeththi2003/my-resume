@@ -1,24 +1,37 @@
-name: "[NewsGraf](https://app.newsgraf.com/ )"
+name: NewsGraf
+date:
 start_date: 2025-07
 end_date: 2025-11
-summary: AI-driven platform for generating and managing news and blog content.
+location:
+summary: AI platform for creating financial content, summarising reports, and
+  checking regulatory compliance, built for an Upwork client with React,
+  TypeScript, MongoDB, Docker, and AWS.
 highlights:
-  - Architected a full-stack platform using Node.js (Express), React
-    (TypeScript), and MongoDB to automate AI-driven news and blog
-    lifecycle management.
-  - Integrated high-performance AI services via Azure OpenAI (GPT-4),
-    implementing Server-Sent Events (SSE) for real-time streaming of
-    long-running AI responses.
-  - Designed a robust backend infrastructure featuring Redis caching,
-    JWT/Cognito authentication, and a Chrome Extension for external data
-    ingestion.
-  - Containerized the entire ecosystem using Docker and deployed it on
-    Linux-based AWS EC2 instances, using Amazon S3 for storage.
-# Same bullets, infrastructure and deployment first.
+  - Built the compliance check feature across the frontend and backend, storing
+    uploaded documents in S3 and connecting to a RAG-based AI service to
+    produce issue reports.
+  - Built the financial report summariser, which turns uploaded PDF, Excel, and
+    CSV files into AI-generated summaries.
+  - Set up a CI/CD pipeline to deploy the frontend and backend to AWS EC2,
+    replacing manual SSH logins, code pulls, and restarts.
+  - Built reader persona management across the frontend and backend, so content
+    can be tailored to different types of investors.
+  - Added React Query caching across the app to reduce repeated API requests.
+highlights_backend:
+  - Built the backend for compliance checks, storing uploaded documents in S3
+    and connecting to a RAG-based AI service to produce issue reports.
+  - Built the backend for summarising PDF, Excel, and CSV financial reports
+    with AI.
+  - Set up a CI/CD pipeline to deploy the application to AWS EC2, replacing
+    manual SSH logins, code pulls, and restarts.
+  - Worked with MongoDB for data storage, and AWS Cognito and JWT for
+    authentication.
 highlights_devops:
-  - Containerized the entire ecosystem using Docker and deployed it on
-    Linux-based AWS EC2 instances, using Amazon S3 for storage.
-  - Set up Redis caching and JWT/AWS Cognito authentication for the Node.js
-    (Express) and MongoDB backend.
-  - Built the full-stack platform with Node.js (Express), React (TypeScript),
-    and MongoDB to automate the AI-driven news and blog content lifecycle.
+  - Set up a CI/CD pipeline to deploy the frontend and backend to AWS EC2,
+    replacing manual SSH logins, code pulls, and restarts.
+  - Used Docker to package the application for a consistent setup across
+    environments.
+  - Managed the running application on EC2 over SSH, including releases and
+    restarts, before automating the process.
+  - Used AWS S3 to store uploaded documents, and worked with AWS Cognito and
+    JWT for authentication.

@@ -1,4 +1,3 @@
-# `highlights` is the full list; SE and Backend use the short sets below.
 name: "[PediaLink](https://github.com/Pedialink-Project/pedialink)"
 date:
 start_date: 2025-07
@@ -21,14 +20,6 @@ highlights:
   - Extended the team's framework with new query builder methods (whereIn,
     whereNotIn, pluck, limit and offset) and data sharing across views in the
     template engine.
-# Full-stack: user-facing features first.
-highlights_se:
-  - Built the parent portal, covering growth tracking, vaccinations, and
-    appointments.
-  - Built child and maternal health records, with automatic at-risk and
-    critical status checks.
-  - Built event booking and the in-app notification service.
-# Backend: services, data, and framework work first.
 highlights_backend:
   - Built the health record services, with automatic at-risk and critical
     status checks.
@@ -36,3 +27,11 @@ highlights_backend:
     appointment worker.
   - Extended the team's query builder with whereIn, whereNotIn, pluck, limit,
     and offset.
+highlights_frontend:
+  - Built the child and maternal health record features for doctors and
+    midwives, covering child profiles, antenatal care, and visit records,
+    with validation and a way to mark records as invalid.
+  - Built the parent portal's dashboard, growth tracking, vaccination,
+    appointment, and calendar pages.
+  - Built event management for admins and event booking for parents,
+    including participant limits, cancellations, and visibility controls.
