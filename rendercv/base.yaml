@@ -1,6 +1,8 @@
 # Shared CV content used by every variant.
 #
 # headline, summary and projects come from variants/<role>.yaml.
+# Sections print in the order they are listed below; Projects and Open Source
+# Contributions are placed right after Experience by scripts/generate.py.
 # skills groups are listed here once; each variant sets their order by label.
 #
 # Experience entries carry an `id` so a variant can pick an alternative
@@ -23,21 +25,30 @@ cv:
       username: Keeththi2003
   custom_connections:
   sections:
-    education:
-      - institution: University of Colombo School of Computing
-        area: Computer Science
-        degree: B.Sc
-        date:
-        start_date: 2024-05
-        end_date: 2028-05
-        location: Colombo, Sri Lanka
-        summary:
-        highlights:
-          - "GPA: 3.08/4.00"
-          - "Relevant Coursework: Data Structures & Algorithms, Software
-            Architecture, Operating Systems, Computer Networks, Machine
-            Learning, Cryptography, Cyber Security, and System and Network
-            Administration"
+    skills:
+      - label: Languages
+        details: TypeScript, JavaScript (ES6+), Python, C/C++, SQL, Go, Kotlin,
+          PHP, Bash
+
+      - label: Frontend & Mobile
+        details: React.js, Next.js, React Native, Tailwind CSS
+
+      - label: Backend & Runtime
+        details: Node.js, Fastify, Express.js, NestJS, FastAPI
+
+      - label: Databases & Caching
+        details: PostgreSQL, MongoDB, Redis, BigQuery, Prisma
+
+      - label: Cloud & DevOps
+        details: Google Cloud (Cloud Run, Cloud SQL), AWS (EC2, S3), Docker,
+          GitHub Actions, CI/CD, CMake, Prometheus, Linux, Git
+
+      - label: Architecture & APIs
+        details: Microservices, Event-Driven Design, Apache Kafka, gRPC,
+          Protobuf, REST APIs, WebSockets
+
+      - label: Testing
+        details: GoogleTest, Jest, Vitest, Playwright, Testcontainers
     experience:
       - id: alphintra
         company: Alphintra
@@ -93,35 +104,24 @@ cv:
         highlights:
           - Designed and redesigned interfaces for multiple projects in Figma,
             including interactive prototypes.
+    education:
+      - institution: University of Colombo School of Computing
+        area: Computer Science
+        degree: B.Sc
+        date:
+        start_date: 2024-05
+        end_date: 2027-05 
+        location: Colombo, Sri Lanka
+        summary:
+        highlights:
+          - "GPA: 3.08/4.00"
+          - "Relevant Coursework: Data Structures & Algorithms, Software
+            Architecture, Operating Systems, Computer Networks, Machine
+            Learning, Cryptography, Cyber Security, and System and Network
+            Administration"
     achievements_&_activities:
       - bullet: Participant | UNESCO Youth Hackathon 2025
       - bullet: Participant | CodeArt Competition 2025 by Q4US
       - bullet: Organizing Committee Lead | UI/UX Hackathon at Asta
       - bullet: Participant | CodeRally 6.0 Hackathon (IEEE Student Branch, IIT)
       # - bullet: Graphic Designer | UCSC Media - Pahasara
-
-    skills:
-      - label: Languages
-        details: TypeScript, JavaScript (ES6+), Python, C/C++, SQL, Go, Kotlin,
-          PHP, Bash
-
-      - label: Frontend & Mobile
-        details: React.js, Next.js, React Native, Tailwind CSS
-
-      - label: Backend & Runtime
-        details: Node.js, Fastify, Express.js, NestJS, FastAPI
-
-      - label: Databases & Caching
-        details: PostgreSQL, MongoDB, Redis, BigQuery, Prisma
-
-      - label: Cloud & DevOps
-        details: Google Cloud Platform (Cloud Run, Cloud SQL), AWS (EC2, S3),
-          Docker, Terraform, GitHub Actions, CI/CD, CMake, Prometheus, Linux,
-          Git
-
-      - label: Architecture & APIs
-        details: Microservices, Event-Driven Design, Apache Kafka, gRPC,
-          Protocol Buffers (Protobuf), REST APIs, WebSockets
-
-      - label: Testing
-        details: GoogleTest, Jest, Vitest, Playwright, Testcontainers
