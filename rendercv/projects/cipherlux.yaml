@@ -3,36 +3,51 @@ date:
 start_date: 2025-10
 end_date: 2026-05
 location:
-summary: AI-powered algorithmic trading platform for an Alphintra client, built
-  as 11+ cloud-native microservices on GCP.
+summary: AI-assisted crypto trading platform with a Python strategy marketplace,
+  built at Alphintra as 11+ microservices on GCP connected by gRPC and Redis,
+  with web, iOS, and Android apps.
 highlights:
-  - Developed 5 cloud-native microservices in Node.js (Fastify) and Python,
-    serving a Next.js web app and a React Native (Expo) mobile app.
-  - Built an event-driven backend with Redis Pub/Sub and Streams, and used
-    gRPC with Protocol Buffers for communication between services.
-  - Built market data pipelines that stream live exchange data over
-    WebSockets, so trading signals and charts update in real time.
-  - Developed AI inference services in Python that analyze market signals
-    and place automated trades based on the trading strategies.
-  - Built CI/CD pipelines with Cloud Build and provisioned infrastructure
-    with Terraform (IaC) for separate dev and prod environments.
-  - Deployed services to GKE, Cloud Run, and Cloud SQL on GCP, securing
-    service and user access with JWT authentication and API key management.
-  - Containerized the services with Docker for multi-container local
-    development, and set up service monitoring in the platform's admin service.
-# Infrastructure and delivery first.
+  - Built the notification service end to end, using Redis queues to send
+    time-sensitive trading alerts by in-app, push (FCM), email, Telegram, and
+    Discord, with rate limiting for each provider.
+  - Built the live market data service for Bybit and parts of the Binance
+    service in Python using WebSockets, and wrote scripts to load historical
+    candle data from Kaggle into partitioned BigQuery tables.
+  - Built the admin service for reviewing user strategies and inspecting live
+    Redis data, reading keys in small batches to avoid slowing down production.
+  - Built most of the Next.js web pages and much of the React Native app, and
+    handled its iOS release through TestFlight and the App Store.
+highlights_backend:
+  - Built the notification service end to end, consuming Redis queues and
+    delivering alerts by in-app, push (FCM), email, Telegram, and Discord, with
+    rate limiting for each provider.
+  - Built the live market data service for Bybit and parts of the Binance
+    service in Python, streaming candles over WebSockets into Redis and
+    BigQuery.
+  - Wrote scripts to fetch historical candle data from Kaggle for all supported
+    coins and timeframes and load it into partitioned BigQuery tables.
+  - Built the admin service, including strategy approval checks and a Redis
+    data viewer that scans keys in small batches to protect the production
+    instance.
+  - Used gRPC and Redis Streams for communication between services, and
+    contributed to the authentication and strategy marketplace services.
+highlights_mobile:
+  - Led development of the React Native (Expo) app for iOS and Android as its
+    main contributor.
+  - Managed the iOS release, including Apple Developer setup, TestFlight
+    testing, and App Store publishing.
+  - Added push notifications with Firebase Cloud Messaging, from the mobile app
+    to the notification service.
+  - Built the notification service behind the app, delivering time-sensitive
+    trading alerts across five channels.
 highlights_devops:
-  - Built CI/CD pipelines with Cloud Build and provisioned infrastructure
-    with Terraform (IaC) for separate dev and prod environments.
-  - Deployed services to GKE, Cloud Run, and Cloud SQL on GCP, securing
-    service and user access with JWT authentication and API key management.
-  - Containerized 5 microservices with Docker for multi-container local
-    development, keeping builds consistent from a developer's machine to GCP.
-  - Set up service monitoring in the platform's admin service to track the
-    health of the running services.
-  - Built an event-driven backend with Redis Pub/Sub and Streams, and used
-    gRPC with Protocol Buffers for communication between services.
-  - Developed the services in Node.js (Fastify) and Python, serving a Next.js
-    web app and a React Native (Expo) mobile app.
-  - Built market data pipelines that stream live exchange data over
-    WebSockets, so trading signals and charts update in real time.
+  - Built the notification service and deployed it to Google Cloud Run, sending
+    time-sensitive trading alerts across five channels.
+  - Used GCP logs to find and fix issues in services running on Cloud Run and
+    Kubernetes (GKE).
+  - Containerised services with Docker for consistent local development and
+    deployment.
+  - Built an admin tool for viewing live Redis data, scanning keys in small
+    batches to avoid slowing down the production instance.
+  - Automated loading of historical market data from Kaggle into partitioned
+    BigQuery tables with scripts, covering all supported coins and timeframes.

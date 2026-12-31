@@ -7,59 +7,66 @@ summary: Peer-to-peer energy trading platform built by a 7-person university
   team as event-driven microservices in C++, Go, and TypeScript, connected by
   Kafka and gRPC.
 highlights:
+  # LATENCY: 10 ms is the target from the docs. Replace it with the measured result after benchmarking.
+  - Built most of the C++20 matching engine, which pairs buy and sell orders by
+    price-time priority, using thread-safe order books and cross-zone matching
+    with grid fees, designed for a target average latency under 10 ms.
+  - Designed and built the notification service as its sole developer, with
+    Kafka consumers, retries, a dead-letter queue, and delivery workers that
+    send in-app, email, and push notifications.
+  - Secured the API gateway with JWT (EdDSA) and an atomic Redis rate limiter
+    (GCRA), and built authenticated WebSocket subscriptions for live updates.
+  - Delivered identity document uploads across four codebases (auth service,
+    API gateway, web, and React Native app), using presigned S3 URLs so files
+    go straight to storage.
+  - Wrote Terraform modules to provision the platform on AWS, including
+    networking, databases, and service hosting, with remote state and separate
+    environments.
+  - Wrote 440+ automated tests in C++ and TypeScript, including integration
+    tests against real Kafka, PostgreSQL, and Redis, and reviewed 35+
+    teammates' pull requests.
+highlights_backend:
   - Built most of the matching engine in C++20, including thread-safe order
-    books, same-zone and cross-zone matching, and order expiry, publishing
-    trade and order events to Kafka as Protobuf.
-  - Built the notification service alone in TypeScript (Fastify). It consumes
-    trade and order events from Kafka with retries and a dead-letter queue,
-    stores each user's inbox in PostgreSQL, and serves it over gRPC.
+    books, same-zone and cross-zone matching, and order expiry, with Protobuf
+    events for Kafka.
+  - Designed and built the notification service in TypeScript (Fastify) as its
+    sole developer, consuming Kafka events with retries and a dead-letter
+    queue, storing inboxes in PostgreSQL, and serving them over gRPC.
   - Added delivery workers with exponential backoff and jitter, a stuck-job
-    reaper, Redis-cached unread counts, and real-time in-app notifications
-    pushed through Kafka and the API gateway.
+    reaper, and Redis-cached unread counts.
   - Built API gateway features in Fastify, including JWT (EdDSA)
     authentication, a Redis rate limiter (GCRA), authenticated WebSocket
     subscriptions, and Google OAuth for web and mobile.
-  - Built KYC document uploads with presigned S3 URLs on MinIO across the
-    auth service, API gateway, web app, and mobile app.
-  - Built the trading, wallet, and KYC screens in the Expo React Native app,
-    including candlestick charts, a live order book, and Google sign-in with
-    PKCE.
-  - Wrote 120+ GoogleTest tests for the matching engine, 140+ Vitest tests for
-    the notification service using Testcontainers (Kafka, PostgreSQL, Redis),
-    and Playwright end-to-end tests for the web app, all run in CI.
-# Mobile app and client-facing work first.
+  - Wrote 120 GoogleTest tests for the matching engine and 320+ Vitest tests
+    for the notification service, including integration tests against real
+    Kafka, PostgreSQL, and Redis using Testcontainers.
 highlights_mobile:
-  - Built the trading, wallet, and KYC screens in the Expo React Native app,
+  - Built trading, wallet, and KYC screens in the Expo React Native app,
     including candlestick charts, a live order book, and Google sign-in with
     PKCE.
   - Set up Jest testing for the mobile app and added test coverage to its CI
     pipeline.
-  - Built KYC document uploads with presigned S3 URLs on MinIO across the
-    auth service, API gateway, web app, and mobile app.
-  - Built API gateway features in Fastify, including JWT (EdDSA)
-    authentication, a Redis rate limiter (GCRA), authenticated WebSocket
-    subscriptions, and Google OAuth for web and mobile.
-  - Built the notification service alone in TypeScript (Fastify), delivering
-    trade and order updates to users in real time through Kafka and gRPC.
-  - Built most of the matching engine in C++20, including thread-safe order
-    books and same-zone and cross-zone matching.
-# Infrastructure, CI, and reliability first.
+  - Built KYC document uploads with presigned S3 URLs on MinIO across the auth
+    service, API gateway, web app, and mobile app.
+  - Built the push notification backend, covering device token registration in
+    the API gateway and delivery through Expo in the notification service.
+  - Built API gateway features used by the app, including JWT authentication,
+    WebSocket subscriptions, and Google OAuth.
 highlights_devops:
+  - Wrote Terraform modules to provision the platform on AWS, including
+    networking, databases, and service hosting, with remote state and separate
+    environments.
   - Set up the matching engine's CI on GitHub Actions with CMake presets,
-    Conan, and Ninja across Linux and macOS, running 120+ GoogleTest tests.
-  - Built the notification service's Kafka pipeline with retries and a
-    dead-letter queue, and delivery workers with exponential backoff, jitter,
-    and a stuck-job reaper.
-  - Instrumented the API gateway and notification service with Prometheus
-    metrics (HTTP latency, Kafka consumption, delivery results, WebSocket
-    connections) for the team's Prometheus and Grafana monitoring stack, and
-    added readiness checks and a containerized database migration step.
+    Conan, and Ninja, building and testing on Linux and macOS.
+  - Built the CI pipeline for the shared infrastructure repository, validating
+    Docker Compose and Prometheus config, linting Dockerfiles and shell
+    scripts, and scanning for leaked secrets with Gitleaks.
+  - Added Prometheus metrics to the notification service, and WebSocket and
+    authentication metrics to the API gateway, for the team's Grafana
+    monitoring stack.
   - Added MinIO object storage to the shared Docker Compose stack, with shell
-    scripts for bucket setup and health checks and an access policy, and used
-    presigned S3 URLs for KYC document uploads.
+    scripts for bucket setup and health checks and a limited-access policy.
+  - Containerised the notification service with readiness checks and a separate
+    database migration step.
   - Wrote integration tests against real Kafka, PostgreSQL, and Redis using
-    Testcontainers, and added Playwright end-to-end tests to the web app's CI
-    pipeline.
-  - Built API gateway features in Fastify, including JWT (EdDSA)
-    authentication and a Redis rate limiter (GCRA).
- 
+    Testcontainers, and added Playwright end-to-end tests to the web app's CI.

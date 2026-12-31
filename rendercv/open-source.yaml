@@ -1,0 +1,37 @@
+# Open source contributions, shown after Projects in every variant.
+# The section is left out of the CV while this list is empty.
+#
+# One entry per project, one highlight per pull request, merged ones first.
+# Keep each highlight to one line, ending with the link and its status
+# (merged, under review, in progress). `id` is only used by variants that
+# pick their own entries with an `open_source` list.
+
+open_source:
+  - id: devlake
+    name: "[Apache DevLake](https://github.com/apache/devlake) (Go)"
+    highlights:
+      - "Added GitHub pull request assignee collection across REST and GraphQL,
+        with a database migration and end-to-end tests
+        ([#9541](https://github.com/apache/devlake/pull/9541), merged)"
+      - "Diagnosed and fixed a clock-drift bug that broke GitHub App token
+        creation in a developer tool, adding a regression test
+        ([#9487](https://github.com/apache/devlake/pull/9487), merged)"
+      - "Fixing stale assignee data left after partial runs and full syncs,
+        following maintainer review
+        ([#9585](https://github.com/apache/devlake/pull/9585), under review)"
+  - id: openriti
+    name: "[OpenRiti](https://github.com/openriti-platform/backstage-plugins)
+      (TypeScript, Backstage)"
+    highlights:
+      - "Made a hardcoded catalog namespace configurable across 7 frontend and
+        backend plugins while keeping backward compatibility
+        ([#1000](https://github.com/openriti-platform/backstage-plugins/pull/1000),
+        under review)"
+  - id: opennsw
+    name: "[OpenNSW, Sri Lanka National Single Window](https://github.com/OpenNSW/nsw-srilanka)
+      (React, TypeScript)"
+    highlights:
+      - "Built a shared React hook for confirmation dialogs
+        ([#1209](https://github.com/OpenNSW/nsw-srilanka/pull/1209), merged)
+        and moved an admin screen to React Query
+        ([#1145](https://github.com/OpenNSW/nsw-srilanka/pull/1145), merged)"

@@ -1,11 +1,15 @@
 # Shared CV content used by every variant.
 #
 # headline, summary and projects come from variants/<role>.yaml.
+# Sections print in the order they are listed below; Projects and Open Source
+# Contributions are placed right after Experience by scripts/generate.py.
 # skills groups are listed here once; each variant sets their order by label.
 #
 # Experience entries carry an `id` so a variant can pick an alternative
-# highlight set for them (e.g. `highlights_devops`). `id` and `highlights_*`
-# keys are stripped by scripts/generate.py before RenderCV sees them.
+# highlight set for them (e.g. `highlights_devops`). `highlights` is the
+# general set, used by SE, so there is no `highlights_se`. `id` and
+# `highlights_*` keys are stripped by scripts/generate.py before RenderCV
+# sees them.
 
 cv:
   name: Keeththigan Kajenthirakumar
@@ -21,21 +25,30 @@ cv:
       username: Keeththi2003
   custom_connections:
   sections:
-    education:
-      - institution: University of Colombo School of Computing
-        area: Computer Science
-        degree: B.Sc
-        date:
-        start_date: 2024-05
-        end_date: 2028-05
-        location: Colombo, Sri Lanka
-        summary:
-        highlights:
-          - "GPA: 3.08/4.00"
-          - "Relevant Coursework: Data Structures & Algorithms, Software
-            Architecture, Operating Systems, Computer Networks, Machine
-            Learning, Cryptography, Cyber Security, and System and Network
-            Administration"
+    skills:
+      - label: Languages
+        details: TypeScript, JavaScript (ES6+), Python, C/C++, SQL, Go, Kotlin,
+          PHP, Bash
+
+      - label: Frontend & Mobile
+        details: React.js, Next.js, React Native, Tailwind CSS
+
+      - label: Backend & Runtime
+        details: Node.js, Fastify, Express.js, NestJS, FastAPI
+
+      - label: Databases & Caching
+        details: PostgreSQL, MongoDB, Redis, BigQuery, Prisma
+
+      - label: Cloud & DevOps
+        details: Google Cloud (Cloud Run, Cloud SQL), AWS (EC2, S3), Docker,
+          GitHub Actions, CI/CD, CMake, Prometheus, Linux, Git
+
+      - label: Architecture & APIs
+        details: Microservices, Event-Driven Design, Apache Kafka, gRPC,
+          Protobuf, REST APIs, WebSockets
+
+      - label: Testing
+        details: GoogleTest, Jest, Vitest, Playwright, Testcontainers
     experience:
       - id: alphintra
         company: Alphintra
@@ -44,28 +57,25 @@ cv:
         start_date: 2025-10
         end_date: present
         location: Colombo, Sri Lanka
-        summary: Building AI automation on Google Workspace, after working on the
-          Cipherlux client platform.
+        summary:
         highlights:
-          - Worked on 5 of the 11+ microservices of Cipherlux, an AI trading
-            platform built for a client, on GCP with Node.js, Python, Redis, and
-            gRPC.
-          - Built a Google Chat project-management app with Google Apps Script,
-            where AI-generated tasks are reviewed through approve, edit, and
-            reject cards, with automated standups and project health reports.
-          - Set up CI for the app, with GitHub Actions (lint, test, build) for
-            its React and TypeScript web client and 400+ Jest tests that must
-            pass before every Apps Script deploy.
+          - Building internal AI automation tools on Google Workspace, including
+            Alphintra Time and Alphintra PM, a Google Chat app with AI-generated
+            tasks, automated standups, and project health reports.
+          - Built the notification, admin, and Bybit market data services for
+            Cipherlux, an AI trading platform with 11+ microservices, and
+            contributed to its web and mobile apps.
+          - Developed 3D models in code for a confidential interactive learning
+            product.
         highlights_devops:
-          - Worked on 5 of the 11+ microservices of Cipherlux, an AI trading
-            platform built for a client, including its Cloud Build and Terraform
-            CI/CD and GKE deployments.
-          - Set up CI for an internal Google Chat app, with GitHub Actions (lint,
-            test, build) for its React and TypeScript web client and 400+ Jest
-            tests that must pass before every Apps Script deploy.
-          - Built the app's AI automation with Google Apps Script, where
-            AI-generated tasks are reviewed through approve, edit, and reject
-            cards, with automated standups and project health reports.
+          - Set up GitHub Actions CI (lint, test, build) for an internal React
+            and TypeScript web client, and made 400+ Jest tests a required step
+            before every Apps Script deployment.
+          - Built the notification service for Cipherlux, an AI trading platform
+            with 11+ microservices, deployed it to Google Cloud Run, and used
+            GCP logs to find and fix issues.
+          - Automated standups and project health reports in Google Chat with
+            Apps Script, with approval steps for AI-generated tasks.
       - id: asta-intern
         company: Asta
         position: Software Engineer Intern
@@ -75,12 +85,14 @@ cv:
         location: Colombo, Sri Lanka
         summary:
         highlights:
-          - Built responsive, SEO-optimized landing pages and web interfaces with
-            React and Next.js.
-          - Developed Node.js APIs and connected them to the frontend, so pages
-            were served by backend data services.
-          - Delivered features end to end in an Agile team, from the UI
-            components to the backend logic behind them.
+          - Built Asta HR, a full-stack hiring portal in Next.js, TypeScript,
+            PostgreSQL, and Prisma, with job posting, applications, a candidate
+            pipeline, and role-based access for recruiters and candidates.
+          - Developed the frontend of Axento, an AI-based project management
+            tool, including its dashboard and a Kanban board with drag-and-drop
+            tasks.
+          - Redesigned and developed the Stop the Desert landing page for a
+            client in Next.js.
       - id: asta-designer
         company: Asta
         position: Associate UI/UX Designer
@@ -90,43 +102,26 @@ cv:
         location: Colombo, Sri Lanka
         summary:
         highlights:
-          - Designed high-fidelity user interfaces and interactive prototypes
-            using Figma, focusing on modern design principles and user-centric
-            flows.
-          - Optimized digital experiences by conducting usability audits and
-            iterating on designs based on stakeholder feedback and user testing.
-        highlights_devops:
-          - Designed high-fidelity user interfaces and interactive prototypes in
-            Figma, focusing on clear user flows and a consistent visual style.
-          - Ran usability audits and user testing, and iterated on designs with
-            stakeholder feedback to improve the user experience.
+          - Designed and redesigned interfaces for multiple projects in Figma,
+            including interactive prototypes.
+    education:
+      - institution: University of Colombo School of Computing
+        area: Computer Science
+        degree: B.Sc
+        date:
+        start_date: 2024-05
+        end_date: 2027-05 
+        location: Colombo, Sri Lanka
+        summary:
+        highlights:
+          - "GPA: 3.08/4.00"
+          - "Relevant Coursework: Data Structures & Algorithms, Software
+            Architecture, Operating Systems, Computer Networks, Machine
+            Learning, Cryptography, Cyber Security, and System and Network
+            Administration"
     achievements_&_activities:
-      - bullet: Finalist | CodeRally 6.0 Hackathon (IEEE Student Branch, IIT)
       - bullet: Participant | UNESCO Youth Hackathon 2025
       - bullet: Participant | CodeArt Competition 2025 by Q4US
       - bullet: Organizing Committee Lead | UI/UX Hackathon at Asta
-      - bullet: Graphic Designer | UCSC Media - Pahasara
-    # TODO: Kotlin, Jetpack Compose, Supabase, Firebase, Kafka, CMake, Conan,
-    # GoogleTest, NestJS and Prisma appear in projects but not here. Add the
-    # ones you want listed (this changes every variant, including SE).
-    skills:
-      - label: Languages
-        details: JavaScript (ES6+), TypeScript, Python, C++, Go, Bash, PHP, C
-
-      - label: Frontend & Mobile
-        details: React.js, Next.js, Tailwind CSS, React Native, Flutter
-
-      - label: Backend & Runtime
-        details: Node.js, Express.js, Fastify, FastAPI
-
-      - label: Databases & Caching
-        details: PostgreSQL, MongoDB, Redis
-
-      - label: Cloud & DevOps
-        details: Google Cloud Platform (Cloud Run, GKE, Cloud SQL, Cloud Build),
-          AWS (EC2, S3), Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub
-          Actions, CI/CD, Prometheus, Grafana, Linux
-
-      - label: Architecture & APIs
-        details: Microservices, gRPC, REST APIs, Protocol Buffers (Protobuf),
-          Apache Kafka, Event-Driven Design
+      - bullet: Participant | CodeRally 6.0 Hackathon (IEEE Student Branch, IIT)
+      # - bullet: Graphic Designer | UCSC Media - Pahasara

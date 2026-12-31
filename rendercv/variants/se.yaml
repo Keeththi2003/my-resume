@@ -1,11 +1,15 @@
 output_name: SE
-headline:
+headline: Software Engineer 
 summary:
-  - Computer Science undergraduate with hands-on experience across multiple software engineering internships, specializing in scalable web and backend systems using React, Next.js, Node.js, and Python. Skilled in designing microservices architectures, REST APIs, and real-time systems with Redis, gRPC, and Docker, with production deployment experience on Google Cloud Platform. Familiar with DevOps practices and Linux-based deployment environments, including CI/CD pipelines and infrastructure as code (Terraform). Built and shipped multiple AI-powered platforms end-to-end, with a strong focus on system design and backend engineering.
+  - Computer Science undergraduate with software engineering internship
+    experience building web and backend systems using React, Node.js, Python
+    and C++. Designed event-driven microservices with Kafka, Redis and gRPC,
+    using Docker and CI/CD, with deployments on Google Cloud and AWS. Built
+    AI-driven workflow automation projects and contributed to open source
+    projects, including Apache DevLake.
 projects:
   - gridx
   - cipherlux
-  - temple-portal
   - newsgraf
 skills_order:
   - Languages
@@ -14,3 +18,4 @@ skills_order:
   - Databases & Caching
   - Cloud & DevOps
   - Architecture & APIs
+  - Testing
