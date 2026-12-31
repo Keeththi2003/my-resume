@@ -1,17 +1,18 @@
 output_name: DevOps
-headline: Computer Science Undergraduate | DevOps & Cloud Engineering
+headline: DevOps & Cloud Engineer
 summary:
-  - Computer Science undergraduate seeking a DevOps internship, with hands-on experience in CI/CD, containers and cloud infrastructure on GCP and AWS. Wrote Terraform modules for AWS, built GitHub Actions pipelines with unit, integration and end-to-end tests, and deployed services to Google Cloud Run and AWS EC2. Added Prometheus metrics and health checks for Grafana monitoring, and containerised services with Docker.
+  - Computer Science undergraduate with hands-on experience in CI/CD, containers and cloud deployment on GCP and AWS. Built GitHub Actions pipelines for C++ and TypeScript services, and automated deployment to AWS EC2, replacing manual releases. Containerized services with Docker, and added Prometheus metrics and health checks for Grafana monitoring. Currently writing Terraform to provision AWS infrastructure. Contributor to open source projects, including Apache DevLake.
 projects:
   - gridx
-  - cipherlux
   - newsgraf
+  - cipherlux
 skills_order:
   - Cloud & DevOps
-  - Architecture & APIs
   - Languages
-  - Backend & Runtime
+  - Architecture & APIs
   - Databases & Caching
+  - Testing
+  - Backend & Runtime
   - Frontend & Mobile
 highlight_sets:
   projects:
@@ -21,7 +22,15 @@ highlight_sets:
   experience:
     alphintra: devops
     asta-designer: devops
-# DevOps-only skills text: drops PHP, C and Flutter.
+# DevOps-only skills text: puts cloud and scripting first, drops PHP, Kotlin and C.
 skills_details:
-  Languages: Python, Bash, TypeScript, JavaScript (ES6+), Go, C++
+  Cloud & DevOps: AWS (EC2, S3), Google Cloud (Cloud Run, Cloud SQL), Docker,
+    Docker Compose, GitHub Actions, CI/CD, Terraform, Linux, Prometheus, Grafana,
+    MinIO, Git
+  Languages: Bash, Python, Go, TypeScript, JavaScript (ES6+), C++, SQL
+  Architecture & APIs: Microservices, Event-Driven Design, Apache Kafka, gRPC,
+    REST APIs, WebSockets
+  Databases & Caching: PostgreSQL, Redis, MongoDB, BigQuery
+  Testing: Playwright, Testcontainers, GoogleTest, Vitest, Jest
+  Backend & Runtime: Node.js, Fastify, Express.js, FastAPI
   Frontend & Mobile: React.js, Next.js, React Native
