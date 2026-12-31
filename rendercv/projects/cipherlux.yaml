@@ -45,7 +45,7 @@ highlights_devops:
     time-sensitive trading alerts across five channels.
   - Used GCP logs to find and fix issues in services running on Cloud Run and
     Kubernetes (GKE).
-  - Containerised services with Docker for consistent local development and
+  - Containerized services with Docker for consistent local development and
     deployment.
   - Built an admin tool for viewing live Redis data, scanning keys in small
     batches to avoid slowing down the production instance.

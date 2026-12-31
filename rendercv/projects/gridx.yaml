@@ -64,9 +64,5 @@ highlights_devops:
   - Added Prometheus metrics to the notification service, and WebSocket and
     authentication metrics to the API gateway, for the team's Grafana
     monitoring stack.
-  - Added MinIO object storage to the shared Docker Compose stack, with shell
-    scripts for bucket setup and health checks and a limited-access policy.
-  - Containerised the notification service with readiness checks and a separate
-    database migration step.
   - Wrote integration tests against real Kafka, PostgreSQL, and Redis using
     Testcontainers, and added Playwright end-to-end tests to the web app's CI.

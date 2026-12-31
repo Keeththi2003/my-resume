@@ -3,14 +3,14 @@ date:
 start_date: 2025-07
 end_date: 2025-11
 location:
-summary: AI platform for creating financial content, summarising reports, and
+summary: AI platform for creating financial content, summarizing reports, and
   checking regulatory compliance, built for an Upwork client with React,
   TypeScript, MongoDB, Docker, and AWS.
 highlights:
   - Built the compliance check feature across the frontend and backend, storing
     uploaded documents in S3 and connecting to a RAG-based AI service to
     produce issue reports.
-  - Built the financial report summariser, which turns uploaded PDF, Excel, and
+  - Built the financial report summarizer, which turns uploaded PDF, Excel, and
     CSV files into AI-generated summaries.
   - Set up a CI/CD pipeline to deploy the frontend and backend to AWS EC2,
     replacing manual SSH logins, code pulls, and restarts.
@@ -20,18 +20,16 @@ highlights:
 highlights_backend:
   - Built the backend for compliance checks, storing uploaded documents in S3
     and connecting to a RAG-based AI service to produce issue reports.
-  - Built the backend for summarising PDF, Excel, and CSV financial reports
+  - Built the backend for summarizing PDF, Excel, and CSV financial reports
     with AI.
   - Set up a CI/CD pipeline to deploy the application to AWS EC2, replacing
     manual SSH logins, code pulls, and restarts.
   - Worked with MongoDB for data storage, and AWS Cognito and JWT for
     authentication.
 highlights_devops:
-  - Set up a CI/CD pipeline to deploy the frontend and backend to AWS EC2,
-    replacing manual SSH logins, code pulls, and restarts.
+  - Managed releases on AWS EC2 over SSH, then automated them with a CI/CD
+    pipeline that deploys the frontend and backend.
   - Used Docker to package the application for a consistent setup across
     environments.
-  - Managed the running application on EC2 over SSH, including releases and
-    restarts, before automating the process.
   - Used AWS S3 to store uploaded documents, and worked with AWS Cognito and
     JWT for authentication.
